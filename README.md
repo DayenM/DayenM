@@ -14,7 +14,7 @@
 
 I'm **Dayen Manoppo**, an AI/ML engineer based in **Manado, Indonesia** and an Informatics graduate of **Sam Ratulangi University**. I work with object detection, efficient models, and the inference pipelines that connect them to usable software.
 
-My focus spans model experimentation, CPU inference, and full-stack applications—from a research notebook to an interactive demo.
+My focus spans model experimentation, CPU inference, and full-stack applications from a research notebook to an interactive demo.
 
 ### Selected work
 
@@ -40,7 +40,3 @@ Built during my computer vision internship at **Dit Intelkam Polda Sulut**. Comb
 | Vision & learning | Python · PyTorch · YOLO · OpenCV |
 | Inference & deployment | OpenVINO · ONNX Runtime · Docker · Linux |
 | Applications | FastAPI · Next.js · TypeScript · Laravel · MySQL |
-
-### Let's build something useful.
-
-Interested in applied computer vision, efficient inference, or an AI engineering opportunity? Reach me on [LinkedIn](https://www.linkedin.com/in/yenn-m) or by [email](mailto:yennmanoppo@gmail.com).
