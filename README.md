@@ -1,26 +1,38 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Dayen Manoppo, AI / ML Engineer. Computer vision. Efficient inference. Useful applications." width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/header-light.svg" />
+  <img src="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/header-dark.svg" alt="Dayen Manoppo, AI / ML Engineer. Computer vision. Efficient inference. Useful applications." width="100%" />
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yenn-m"><img src="https://img.shields.io/badge/LinkedIn-yenn--m-26153F?style=for-the-badge&labelColor=100B1C" alt="LinkedIn: yenn-m" /></a>
-  <a href="mailto:yennmanoppo@gmail.com"><img src="https://img.shields.io/badge/Email-yennmanoppo%40gmail.com-26153F?style=for-the-badge&logo=gmail&logoColor=C9AEF1&labelColor=100B1C" alt="Email: dayenx.dev@gmail.com" /></a>
+  <a href="mailto:dayenx.dev@gmail.com"><img src="https://img.shields.io/badge/Email-dayenx.dev%40gmail.com-26153F?style=for-the-badge&logo=gmail&logoColor=C9AEF1&labelColor=100B1C" alt="Email: dayenx.dev@gmail.com" /></a>
   <img src="https://img.shields.io/badge/Based_in-Manado%2C_Indonesia-26153F?style=for-the-badge&labelColor=100B1C" alt="Based in Manado, Indonesia" />
 </p>
 
-## Turning computer vision research into working applications.
+<br />
 
-I'm **Dayen Manoppo**, an AI/ML engineer and Informatics graduate of **Sam Ratulangi University**. I train and tune YOLO detectors, make them fast enough for CPUs and edge devices, and build the pipelines and dashboards that put them to work.
+<p align="center"><b>Turning computer vision research into working applications.</b></p>
 
-> **Open to full-time roles** in AI, computer vision and ML engineering, in Indonesia or abroad.
+<p align="center">
+I'm <b>Dayen Manoppo</b>, an AI/ML engineer and Informatics graduate of <b>Sam Ratulangi University</b>.<br />
+I train and tune YOLO detectors, make them fast enough for CPUs and edge devices,<br />
+and build the pipelines and dashboards that put them to work.
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="33%"><h3>30–60 FPS</h3><sub>YOLOv12-nano on CPU in a live CCTV pipeline (ONNX Runtime)</sub></td>
-    <td align="center" width="33%"><h3>3 papers</h3><sub>co-authored in computer vision, 2025–2026</sub></td>
-    <td align="center" width="33%"><h3>96.75 / 100</h3><sub>field evaluation from leadership at my CV internship</sub></td>
-  </tr>
-</table>
+<br />
+
+<a href="mailto:dayenx.dev@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/open-to-work-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/open-to-work-light.svg" />
+    <img src="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/open-to-work-dark.svg" alt="Open to full-time roles in AI, computer vision and ML engineering, in Indonesia or abroad." width="100%" />
+  </picture>
+</a>
+
+<br /><br />
+
+<img src="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/divider.svg" width="100%" alt="" />
 
 ## Selected work
 
@@ -32,23 +44,15 @@ Edge surveillance system for real-time crowd monitoring on CCTV streams. A multi
 *Improving the Performance of YOLOv12-Nano Using Efficient Feature Convolution with Attention for Waste Detection on Water Surfaces.* Architecture experiments and systematic channel tuning to cut parameters and GFLOPs for resource-constrained devices, trained on the IWHR dataset.  
 `PyTorch` `YOLOv12` `Attention` `Efficient models`
 
-**03 / AI Vision Laboratory**  
-A portfolio and interactive detection workspace with **Image, Video, Webcam and Compare labs**, built with Next.js and FastAPI, with OpenVINO CPU inference and an admin panel for model visibility and resource controls.  
-`Next.js` `TypeScript` `FastAPI` `OpenVINO`
-
-**04 / [Daymark](https://github.com/DayenM/Daymark)** · *open source, MIT*  
-A local-first Windows workspace for tasks, projects, notes and a calendar that lives in a Dynamic Island at the top of the screen. Rust handles validation, reminders and data access over on-device SQLite.  
-`Tauri 2` `Rust` `React` `TypeScript` `SQLite`
-
-**05 / [yenigma](https://github.com/DayenM/yenigma)** · *[yenigma.vercel.app](https://yenigma.vercel.app)*  
-A Dynamic Island for Windows with synced lyrics, focus, clipboard and notifications, plus **Ask**: answers from any OpenAI-compatible model, with screen or image input and speech transcribed on your own PC.  
-`Rust` `Tauri 2` `LLM integration` `Windows`
+<img src="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/divider.svg" width="100%" alt="" />
 
 ## Publications
 
 1. **D. Manoppo** et al., "Water Surface Trash Detection Using Efficient Network," *JICT*, vol. 8, no. 1, pp. 81–90, 2026.
 2. N. M. S. Mustikayani, **D. Manoppo** et al., "A Lightweight Drowning Person Detection Using Deep Learning Algorithm," *JIM*, vol. 18, no. 1, pp. 34–45, 2026.
 3. M. M. Wungow, **D. Manoppo** et al., "Improving Efficient Ship Detection Performance Using Contextual Transformers," *JAIC*, vol. 9, no. 6, pp. 3648–3656, 2025.
+
+<img src="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/divider.svg" width="100%" alt="" />
 
 ## Toolbox
 
@@ -98,9 +102,9 @@ A Dynamic Island for Windows with synced lyrics, focus, clipboard and notificati
   </tr>
 </table>
 
----
+<img src="https://raw.githubusercontent.com/DayenM/DayenM/main/assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
-  <sub>S.Kom., Informatics Engineering · Sam Ratulangi University · 2022–2026 · GPA 3.85</sub><br />
-  <sub>Reach me on <a href="https://www.linkedin.com/in/yenn-m">LinkedIn</a> or at <a href="mailto:yennmanoppo@gmail.com">yennmanoppo@gmail.com</a>.</sub>
+  <sub>S.Kom., Informatics Engineering · Sam Ratulangi University · 2022–2026</sub><br />
+  <sub>Reach me on <a href="https://www.linkedin.com/in/yenn-m">LinkedIn</a> or at <a href="mailto:dayenx.dev@gmail.com">dayenx.dev@gmail.com</a>.</sub>
 </p>
