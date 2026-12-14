@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yenn-m"><img src="https://img.shields.io/badge/LinkedIn-yenn--m-26153F?style=for-the-badge&labelColor=100B1C" alt="LinkedIn: yenn-m" /></a>
-  <a href="mailto:yennmanoppo@gmail.com"><img src="https://img.shields.io/badge/Email-yennmanoppo%40gmail.com-26153F?style=for-the-badge&logo=gmail&logoColor=C9AEF1&labelColor=100B1C" alt="Email: yennmanoppo@gmail.com" /></a>
+  <a href="mailto:yennmanoppo@gmail.com"><img src="https://img.shields.io/badge/Email-yennmanoppo%40gmail.com-26153F?style=for-the-badge&logo=gmail&logoColor=C9AEF1&labelColor=100B1C" alt="Email: dayenx.dev@gmail.com" /></a>
   <img src="https://img.shields.io/badge/Based_in-Manado%2C_Indonesia-26153F?style=for-the-badge&labelColor=100B1C" alt="Based in Manado, Indonesia" />
 </p>
 
