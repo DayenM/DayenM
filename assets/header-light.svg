@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="title">Dayen Manoppo, AI / ML Engineer</title>
+  <desc id="desc">Animated banner: Dayen Manoppo, AI / ML engineer for computer vision and efficient inference, with a neural network and a detection box.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#F7F3FE"/><stop offset="1" stop-color="#EDE4FC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1000 170) rotate(90) scale(300 380)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA" stop-opacity="0.22"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1B1229"/><stop offset="0.42" stop-color="#1B1229"/>
+      <stop offset="0.5" stop-color="#6D3FB8"/><stop offset="0.58" stop-color="#1B1229"/><stop offset="1" stop-color="#1B1229"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-700 0;700 0;700 0" keyTimes="0;0.45;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="58" y1="0" x2="690" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C4DC4"/><stop offset="1" stop-color="#7C4DC4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7C4DC4" stop-opacity="0"/><stop offset="0.5" stop-color="#7C4DC4" stop-opacity="0.35"/><stop offset="1" stop-color="#7C4DC4" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#7C4DC4" fill-opacity="0.10"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="340" rx="24"/></clipPath>
+    <clipPath id="right"><rect x="776" width="424" height="340"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#glow)"><animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="776" width="424" height="340" fill="url(#grid)"/>
+    <path d="M776 0V340" stroke="#7C4DC4" stroke-opacity="0.12"/>
+
+    <g clip-path="url(#right)">
+      <rect x="776" y="-60" width="424" height="60" fill="url(#scan)">
+        <animate attributeName="y" values="-60;340" dur="5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <path d="M860 92L960 62M860 92L960 134M860 92L960 210M860 92L960 282M860 172L960 62M860 172L960 134M860 172L960 210M860 172L960 282M860 252L960 62M860 252L960 134M860 252L960 210M860 252L960 282M960 62L1062 120M960 62L1062 224M960 134L1062 120M960 134L1062 224M960 210L1062 120M960 210L1062 224M960 282L1062 120M960 282L1062 224M1062 120L1138 172M1062 224L1138 172" stroke="#7C4DC4" stroke-opacity="0.22" stroke-width="1.4"/>
+    <path d="M860 172L960 134L1062 120L1138 172" stroke="#7C4DC4" stroke-opacity="0.85" stroke-width="2"/>
+    <path d="M860 172L960 134L1062 120L1138 172" stroke="#6D3FB8" stroke-width="3" stroke-linecap="round" stroke-dasharray="26 400">
+      <animate attributeName="stroke-dashoffset" values="26;-330" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M860 252L960 210L1062 224L1138 172" stroke="#7C4DC4" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="20 420">
+      <animate attributeName="stroke-dashoffset" values="20;-330" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+    </path>
+    <g>
+      <circle cx="860" cy="92" r="6.5" fill="#FFFFFF" stroke="#9B7BD0" stroke-width="1.5"/>
+      <circle cx="860" cy="172" r="7" fill="#7C4DC4" stroke="#9B7BD0" stroke-width="1.5"><animate attributeName="r" values="7;8.5;7" dur="3s" begin="0.3s" repeatCount="indefinite"/></circle>
+      <circle cx="860" cy="252" r="6.5" fill="#FFFFFF" stroke="#9B7BD0" stroke-width="1.5"/>
+      <circle cx="960" cy="62" r="6.5" fill="#FFFFFF" stroke="#9B7BD0" stroke-width="1.5"/>
+      <circle cx="960" cy="134" r="7" fill="#7C4DC4" stroke="#9B7BD0" stroke-width="1.5"><animate attributeName="r" values="7;8.5;7" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+      <circle cx="960" cy="210" r="6.5" fill="#FFFFFF" stroke="#9B7BD0" stroke-width="1.5"/>
+      <circle cx="960" cy="282" r="6.5" fill="#FFFFFF" stroke="#9B7BD0" stroke-width="1.5"/>
+      <circle cx="1062" cy="120" r="7" fill="#7C4DC4" stroke="#9B7BD0" stroke-width="1.5"><animate attributeName="r" values="7;8.5;7" dur="3s" begin="2.1s" repeatCount="indefinite"/></circle>
+      <circle cx="1062" cy="224" r="6.5" fill="#FFFFFF" stroke="#9B7BD0" stroke-width="1.5"/>
+      <circle cx="1138" cy="172" r="7" fill="#7C4DC4" stroke="#9B7BD0" stroke-width="1.5"><animate attributeName="r" values="7;8.5;7" dur="3s" begin="2.6999999999999997s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <g stroke="#0F9D74" stroke-width="2.5" stroke-linecap="round">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.12;0.75;0.85;1" dur="6s" repeatCount="indefinite"/>
+      <path d="M1104 150V138H1116M1160 138H1172V150M1172 194V206H1160M1116 206H1104V194"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#0F9D74">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.18;0.25;0.75;0.85;1" dur="6s" repeatCount="indefinite"/>
+      <text x="1104" y="130">object 0.97</text>
+    </g>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+      <text x="58" y="74" fill="#6D3FB8" font-size="17" font-weight="600" letter-spacing="4">AI / ML ENGINEER · COMPUTER VISION</text>
+      <text x="54" y="150" fill="url(#shine)" font-size="64" font-weight="700" letter-spacing="-2">Dayen Manoppo</text>
+      <text x="58" y="190" fill="#4B3F5F" font-size="22">Computer vision. Efficient inference. Useful applications.</text>
+    </g>
+    
+    <clipPath id="c0"><rect x="58" y="214" width="0" height="34">
+      <animate attributeName="width" values="0;428.4;428.4;0;0" keyTimes="0;0.1;0.26;0.31;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#c0)"><text x="58" y="238" textLength="428.4" lengthAdjust="spacingAndGlyphs" fill="#3B2A5C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21">&gt; training &amp; tuning YOLO detectors</text></g>
+    <rect x="58" y="219" width="2.5" height="24" rx="1" fill="#7C4DC4" opacity="0">
+      <animate attributeName="x" values="58.0;486.4;486.4;58.0;58.0" keyTimes="0;0.1;0.26;0.31;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.31;0.3101;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <clipPath id="c1"><rect x="58" y="214" width="0" height="34">
+      <animate attributeName="width" values="0;516.6;516.6;0;0" keyTimes="0;0.1;0.26;0.31;1" dur="12s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#c1)"><text x="58" y="238" textLength="516.6" lengthAdjust="spacingAndGlyphs" fill="#3B2A5C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21">&gt; shipping fast inference on CPU and edge</text></g>
+    <rect x="58" y="219" width="2.5" height="24" rx="1" fill="#7C4DC4" opacity="0">
+      <animate attributeName="x" values="58.0;574.6;574.6;58.0;58.0" keyTimes="0;0.1;0.26;0.31;1" dur="12s" begin="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.31;0.3101;1" dur="12s" begin="4s" repeatCount="indefinite"/>
+    </rect>
+    <clipPath id="c2"><rect x="58" y="214" width="0" height="34">
+      <animate attributeName="width" values="0;453.6;453.6;0;0" keyTimes="0;0.1;0.26;0.31;1" dur="12s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#c2)"><text x="58" y="238" textLength="453.6" lengthAdjust="spacingAndGlyphs" fill="#3B2A5C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21">&gt; research notebooks to working apps</text></g>
+    <rect x="58" y="219" width="2.5" height="24" rx="1" fill="#7C4DC4" opacity="0">
+      <animate attributeName="x" values="58.0;511.6;511.6;58.0;58.0" keyTimes="0;0.1;0.26;0.31;1" dur="12s" begin="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.31;0.3101;1" dur="12s" begin="8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M58 274H690" stroke="url(#rule)" stroke-width="2"/>
+    <text x="58" y="306" fill="#7A6C8F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" letter-spacing="1.6">GITHUB.COM/DAYENM  ·  MANADO, INDONESIA</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="23.5" stroke="#C9B6EA" stroke-opacity="0.9"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4Mzc3NzFhZC1jNmI2LTQ5NjgtOWY5Zi1hODBkMmMwZmMzZmIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOetEtqIg+2dApr8nl/7HFEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNjY5NjYxMy03YWJhLTRmMzYtOTBhZS0yZWQzNDc3Y2UxMmZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo0Rf2UzDqwBNEaa5wlc6okQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggEmAh3fTyPI8YSUqN3QClEPMRKxSHAYG7uedXSqqnVUikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGNPhEjAKEWofMouI4MAn5sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKiIWv6LCZ6Q/+EToeZP77+PfeUrUX6P4G2+l7wVuxAjZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSRvZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjgzNzc3MWFkLWM2YjYtNDk2OC05ZjlmLWE4MGQyYzBmYzNmYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc3MmIwYjFlLTNmN2EtNDdmZS1hNTVlLWEzNTVmMTgyNmE0NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCASYCHd9PI8jxhJSo3dAKUQ8xErFIcBgbu551dKqqdVSKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggEcZN47F5JOPpBR5JWZctW4xfgE/x81Onu24bdt5qR6miY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggBUNEcnTKBh1Hw/yeHexQhXcCKM/CsWupproS+GX3PAR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDVn6vpz7+7unlu5+bftjivLQt1NnHS1qH87Jjz/nVbY/fxOhBlGGv14fLJiGmH6PIj3ZbVWeQl5GeoAW6ZMCP0=</c2pa:manifest></metadata></svg>
